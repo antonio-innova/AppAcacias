@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* Product Sans - Tipografía principal */
+@font-face {
+  font-family: 'Product Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/MattKetmo/product-sans@gh-pages/ProductSans-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/MattKetmo/product-sans@gh-pages/ProductSans-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/MattKetmo/product-sans@gh-pages/ProductSans-Italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/MattKetmo/product-sans@gh-pages/ProductSans-BoldItalic.woff2') format('woff2');
+}
+
+@theme {
+  /* Brand Palette */
+  --color-brand-red: #E51D1D;
+  --color-brand-black: #000000;
+  --color-brand-yellow: #FCB817;
+  --color-brand-orange: #FB931F;
+  --color-brand-brown: #8E5C1C;
+
+  /* Semantic Tokens */
+  --color-primary: var(--color-brand-red);
+  --color-primary-hover: #C61515;
+  --color-secondary: var(--color-brand-yellow);
+  --color-accent: var(--color-brand-orange);
+
+  --color-background: #F8F9FA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F3F4F6;
+
+  --color-text-main: #000000;
+  --color-text-muted: #525252;
+  --color-text-inverse: #FFFFFF;
+
+  /* Legacy Compatibility (Do not remove) */
+  --color-accent-red: var(--color-brand-red);
+  --color-primary-mustard: var(--color-brand-yellow);
+  --color-neutral-900: var(--color-brand-black);
+
+  /* Border Radius */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  /* Tipografía - Product Sans */
+  --font-sans: 'Product Sans', system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  /* Legacy/Variable interop if needed, mostly handled by @theme for TW v4 */
+  --brand-red: #E51D1D;
+  --brand-yellow: #FCB817;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  font-family: 'Product Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Modern Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D1D5DB;
+}

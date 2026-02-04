@@ -1,0 +1,19 @@
+{
+  "appId": "com.acacias.app",
+  "appName": "Las Acacias",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "icon": "public/icon.png",
+  "splash": {
+    "image": "public/splash.png",
+    "backgroundColor": "#ffffff"
+  },
+  "server": {
+    "url": "https://ap-pacacias.vercel.app",
+    "cleartext": false,
+    "allowNavigation": [
+      "https://ap-pacacias.vercel.app",
+      "https://ap-pacacias.vercel.app/*"
+    ]
+  }
+}
