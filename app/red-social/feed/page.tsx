@@ -142,7 +142,7 @@ export default function FeedPage() {
         }
     };
 
-    const isProfessorOrAdmin = profile?.role === 'admin' || profile?.role === 'docente' || profile?.role === 'coordinador';
+    const isProfessorOrAdmin = profile?.role === 'admin' || profile?.role === 'docente' || profile?.role === 'coordinador' || profile?.role === 'red_social';
 
 
 

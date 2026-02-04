@@ -103,7 +103,7 @@ export default function NuevoPodcastPage() {
 
     React.useEffect(() => {
         if (authLoading) return;
-        if (profile && profile.role !== 'admin' && profile.role !== 'docente' && profile.role !== 'coordinador') {
+        if (profile && profile.role !== 'admin' && profile.role !== 'docente' && profile.role !== 'coordinador' && profile.role !== 'red_social') {
             setRedirecting(true);
             router.replace('/red-social/radio');
         }

@@ -99,18 +99,18 @@ const menuGroups: MenuGroup[] = [
     {
         title: 'Servicios',
         items: [
-            { label: 'Cafetín', icon: IconShoppingBag, href: '/cafetin', roles: ['admin', 'alumno', 'padre', 'profesor', 'coordinador'] },
-            { label: 'Mis Pedidos Cafetín', icon: IconClipboardList, href: '/cafetin/mis-pedidos', roles: ['admin', 'alumno', 'padre', 'profesor', 'coordinador'] },
-            { label: 'Compra de Bienes', icon: IconShoppingCart, href: '/compra-bienes', roles: ['admin', 'alumno', 'padre', 'profesor', 'coordinador'] },
-            { label: 'Mis Pedidos Bienes', icon: IconPackage, href: '/compra-bienes/mis-pedidos', roles: ['admin', 'alumno', 'padre', 'profesor', 'coordinador'] },
+            { label: 'Cafetín', icon: IconShoppingBag, href: '/cafetin', roles: ['all'] },
+            { label: 'Mis Pedidos Cafetín', icon: IconClipboardList, href: '/cafetin/mis-pedidos', roles: ['all'] },
+            { label: 'Compra de Bienes', icon: IconShoppingCart, href: '/compra-bienes', roles: ['all'] },
+            { label: 'Mis Pedidos Bienes', icon: IconPackage, href: '/compra-bienes/mis-pedidos', roles: ['all'] },
         ]
     },
     {
         title: 'Comunidad',
         items: [
             { label: 'Red Social', icon: IconDevicePhoneMobile, href: '/red-social', roles: ['all'] },
-            { label: 'Radio', icon: IconRadio, href: '/red-social/radio', roles: ['admin', 'alumno', 'profesor', 'coordinador'] },
-            { label: 'Chat', icon: IconChatBubble, href: '/red-social/chat', roles: ['admin', 'alumno', 'profesor', 'coordinador'] },
+            { label: 'Radio', icon: IconRadio, href: '/red-social/radio', roles: ['all'] },
+            { label: 'Chat', icon: IconChatBubble, href: '/red-social/chat', roles: ['all'] },
         ]
     },
     {
@@ -127,11 +127,12 @@ const menuGroups: MenuGroup[] = [
             { label: 'Gestor de Cobros', icon: IconCheckCircle, href: '/cobranza/admin', roles: ['admin', 'personal_cobranza'] },
             { label: 'Inscripciones', icon: IconDocumentText, href: '/admin/inscripciones', roles: ['admin', 'personal_cobranza', 'coordinador'] },
             { label: 'Gestión de Alumnos', icon: IconUserGroup, href: '/admin/inscripciones-modulo/alumnos', roles: ['admin', 'coordinador'] },
+            { label: 'Gestión de Personal', icon: IconUserGroup, href: '/admin/gestion-personal', roles: ['admin'] },
             { label: 'Gestión de Docentes', icon: IconAcademicCap, href: '/admin/personal', roles: ['admin', 'coordinador'] },
             { label: 'Gestor - Cafetín', icon: IconCog, href: '/cafetin/admin/inventario', roles: ['admin', 'personal_cafetin', 'coordinador'] },
             { label: 'Pedidos - Cafetín', icon: IconClipboardList, href: '/cafetin/admin/pedidos', roles: ['admin', 'personal_cafetin', 'coordinador'] },
-            { label: 'Gestor - Bienes', icon: IconCube, href: '/compra-bienes/admin/inventario', roles: ['admin', 'coordinador'] },
-            { label: 'Pedidos - Bienes', icon: IconPackage, href: '/compra-bienes/admin/pedidos', roles: ['admin', 'coordinador'] },
+            { label: 'Gestor - Bienes', icon: IconCube, href: '/compra-bienes/admin/inventario', roles: ['admin', 'coordinador', 'personal_compra'] },
+            { label: 'Pedidos - Bienes', icon: IconPackage, href: '/compra-bienes/admin/pedidos', roles: ['admin', 'coordinador', 'personal_compra'] },
             { label: 'Gestión de Entradas', icon: IconArrowRightOnRectangle, href: '/admin/entradas-salidas', roles: ['admin', 'coordinador'] },
         ]
     }
