@@ -10,6 +10,8 @@ import { Toast } from '@/components/ui/Toast';
 
 
 
+
+
 export default function SocialPage() {
     const [posts, setPosts] = useState<any[]>([]);
     const [newPost, setNewPost] = useState('');
